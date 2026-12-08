@@ -1,2 +1,34 @@
-# crop-recommendation-system
-ML-based crop recommender: predicts the best crop from soil nutrients (N, P, K), temperature, humidity, pH and rainfall. Random Forest (99.5% accuracy) with top-3 probabilities, deployed on Streamlit.
+# 🌾 Crop Recommendation System
+
+An ML app that recommends the best crop to grow based on soil and weather conditions.
+
+**🔗 Live Demo:** <YOUR-URL>
+
+## Features
+- Predicts the best crop from 22 crops
+- Shows **Top-3 recommendations with confidence %**
+- Inputs: Nitrogen, Phosphorus, Potassium, Temperature, Humidity, Soil pH, Rainfall
+
+## Model Comparison
+| Model | Test Accuracy |
+|---|---|
+| Logistic Regression | 97.27% |
+| XGBoost | 98.64% |
+| **Random Forest** | **99.55%** |
+
+5-fold cross-validation mean accuracy: **99.45%**
+
+## Tech Stack
+Python, Pandas, NumPy, Scikit-learn, XGBoost, Matplotlib, Seaborn, Streamlit
+
+## Dataset
+[Crop Recommendation Dataset](https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset) (2200 samples, 22 crops, 7 features)
+
+## Run Locally
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+## Note
+The dataset is clean and well separated, so accuracy is very high. Real-world field data would be noisier.
