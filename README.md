@@ -1,9 +1,10 @@
 # 🌾 Crop Recommendation System
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://crop-recommendation-system-ccznube4yfwhluixvdjdc9.streamlit.app/)
 
 An ML app that recommends the best crop to grow based on soil and weather conditions.
 
-**🔗 Live Demo:** [<YOUR-URL>](https://crop-recommendation-system-ccznube4yfwhluixvdjdc9.streamlit.app/)
+**🔗 Live Demo:** [https://crop-recommendation-system-ccznube4yfwhluixvdjdc9.streamlit.app/](https://crop-recommendation-system-ccznube4yfwhluixvdjdc9.streamlit.app/)
 
 ## Features
 - Predicts the best crop from 22 crops
